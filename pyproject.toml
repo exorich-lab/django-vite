@@ -1,0 +1,32 @@
+[project]
+name = "django-vite-starter"
+version = "0.1.0"
+description = "Django starter with Vite, Tailwind CSS v4, HTMX and Alpine.js"
+authors = [
+    {name = "Django Vite Starter"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "django>=5.2.7",
+    "django-environ>=0.11.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "django-debug-toolbar>=4.4.6",
+    "django-extensions>=3.2.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["config", "core"]
+
+[dependency-groups]
+dev = [
+    "django-debug-toolbar>=4.4.6",
+    "django-extensions>=3.2.3",
+]

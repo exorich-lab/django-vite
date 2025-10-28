@@ -1,0 +1,67 @@
+{% load vite_tags %}
+<!DOCTYPE html>
+<html lang="en" class="min-h-full" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Django Vite Starter{% endblock %}</title>
+    <meta name="description" content="{% block description %}Django starter with Vite, Tailwind CSS v4, HTMX and Alpine.js{% endblock %}">
+    
+    {% vite_assets %}
+    
+    {% block extra_css %}{% endblock %}
+</head>
+<body class="min-h-screen bg-base-100 text-base-content transition-colors duration-300">
+    <div class="flex min-h-screen flex-col">
+        {% block header %}
+        <header class="border-b border-base-200 bg-base-100">
+            <nav class="navbar mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="navbar-start gap-2">
+                    <a href="/" class="btn btn-ghost text-2xl font-semibold normal-case">
+                        <span class="text-primary">Django</span> Vite Starter
+                    </a>
+                    <span class="badge badge-primary badge-outline hidden md:inline-flex">Tailwind v4</span>
+                    <span class="badge badge-secondary badge-outline hidden md:inline-flex">DaisyUI v5</span>
+                </div>
+                <div class="navbar-end">
+                    <button id="theme-toggle" type="button" class="btn btn-circle btn-ghost swap swap-rotate text-xl" aria-label="Toggle theme">
+                        <span class="swap-on">☀️</span>
+                        <span class="swap-off">🌙</span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+        {% endblock %}
+
+        <main class="flex-1">
+            {% block content %}
+            <section class="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl font-bold text-base-content">Welcome to Django Vite Starter!</h2>
+                    <p class="mt-3 text-base-content/70">This is a demonstration of Tailwind CSS v4 integration with Django.</p>
+                </div>
+            </section>
+            {% endblock %}
+        </main>
+
+        {% block footer %}
+        <footer class="border-t border-base-200 bg-base-100">
+            <div class="footer footer-center mx-auto max-w-7xl gap-2 px-4 py-6 sm:px-6 lg:px-8">
+                <aside>
+                    <p class="text-sm text-base-content/70">
+                        Built with ❤️ using Django, Vite, Tailwind CSS v4, HTMX &amp; Alpine.js
+                    </p>
+                </aside>
+                <nav class="grid grid-flow-col gap-4">
+                    <a class="link link-hover" href="https://www.djangoproject.com/" target="_blank" rel="noreferrer">Django</a>
+                    <a class="link link-hover" href="https://vitejs.dev/" target="_blank" rel="noreferrer">Vite</a>
+                    <a class="link link-hover" href="https://daisyui.com/" target="_blank" rel="noreferrer">daisyUI</a>
+                </nav>
+            </div>
+        </footer>
+        {% endblock %}
+    </div>
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

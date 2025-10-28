@@ -1,0 +1,9 @@
+{% load vite_tags %}
+
+{% if debug %}
+    {{ vite_hmr_client|safe }}
+{% endif %}
+
+{{ vite_css|safe }}
+
+<script type="module" src="{{ vite_js }}"></script>

@@ -1,0 +1,270 @@
+{% extends 'base.html' %}
+
+{% block title %}Home - Django Vite Starter{% endblock %}
+
+{% block content %}
+<div class="space-y-16">
+    <!-- Hero Section -->
+    <section class="hero rounded-box border border-base-300 bg-base-200">
+        <div class="hero-content flex-col gap-12 lg:flex-row">
+            <div class="flex-1 space-y-6">
+                <div class="badge badge-outline badge-primary">Modern Stack</div>
+                <h1 class="text-5xl font-bold leading-tight">
+                    Build delightful Django apps with
+                    <span class="text-primary">daisyUI</span> components.
+                </h1>
+                <p class="text-lg opacity-80">
+                    Rapidly prototype full-stack features using Tailwind CSS v4, daisyUI v5, HTMX, and Alpine.js —
+                    all bundled with Vite for an incredible developer experience.
+                </p>
+                <div class="flex flex-wrap gap-3">
+                    <a class="btn btn-primary" href="https://daisyui.com/components/" target="_blank" rel="noreferrer">
+                        Explore Components
+                    </a>
+                    <a class="btn btn-outline" href="https://github.com/" target="_blank" rel="noreferrer">
+                        View Source
+                    </a>
+                </div>
+            </div>
+            <div class="flex-1">
+                <div class="mockup-browser border border-base-300 bg-base-100">
+                    <div class="mockup-browser-toolbar">
+                        <div class="input border-base-300">http://localhost:8000/</div>
+                    </div>
+                    <div class="bg-base-200 px-8 py-10">
+                        <ul class="timeline timeline-vertical timeline-compact">
+                            <li>
+                                <div class="timeline-middle text-primary">⚙️</div>
+                                <div class="timeline-start timeline-box">
+                                    Tailwind CSS v4
+                                    <p class="text-sm opacity-70">Utility-first CSS with lightning fast HMR.</p>
+                                </div>
+                                <hr/>
+                            </li>
+                            <li>
+                                <hr/>
+                                <div class="timeline-middle text-secondary">⚡</div>
+                                <div class="timeline-end timeline-box">
+                                    Vite + HTMX
+                                    <p class="text-sm opacity-70">Instant reloads and progressive enhancement.</p>
+                                </div>
+                                <hr/>
+                            </li>
+                            <li>
+                                <hr/>
+                                <div class="timeline-middle text-accent">🎨</div>
+                                <div class="timeline-start timeline-box">
+                                    daisyUI Components
+                                    <p class="text-sm opacity-70">Beautiful UI kit built on Tailwind primitives.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="grid gap-6 lg:grid-cols-3">
+        <div class="stats stats-vertical sm:stats-horizontal shadow-lg">
+            <div class="stat">
+                <div class="stat-figure text-primary">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" class="inline-block h-8 w-8 stroke-current"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path></svg>
+                </div>
+                <div class="stat-title">Frontend Build</div>
+                <div class="stat-value text-primary">Vite</div>
+                <div class="stat-desc">Hot Module Reloading ready</div>
+            </div>
+            
+            <div class="stat">
+                <div class="stat-figure text-secondary">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="inline-block h-8 w-8 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.5 8.5A5.5 5.5 0 0118 12a5.5 5.5 0 11-10.5-3.5z"></path></svg>
+                </div>
+                <div class="stat-title">UI Kit</div>
+                <div class="stat-value text-secondary">daisyUI</div>
+                <div class="stat-desc">40+ themed components</div>
+            </div>
+            
+            <div class="stat">
+                <div class="stat-figure text-accent">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="inline-block h-8 w-8 stroke-current" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7h18M3 12h18M3 17h18"></path></svg>
+                </div>
+                <div class="stat-title">Backend</div>
+                <div class="stat-value text-accent">Django 5</div>
+                <div class="stat-desc">Production ready APIs</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Cards -->
+    <section>
+        <h2 class="mb-6 text-3xl font-semibold">Batteries Included</h2>
+        <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">🎨</span>
+                        Tailwind CSS v4
+                    </div>
+                    <p>Utility-first styling with the next-gen Tailwind engine integrated via Vite.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-primary badge-outline">Atomic CSS</div>
+                        <div class="badge badge-primary badge-outline">JIT</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">⚡</span>
+                        Vite Dev Server
+                    </div>
+                    <p>Ultra-fast bundling, TypeScript support, and instant hot reloads.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-secondary badge-outline">ESM</div>
+                        <div class="badge badge-secondary badge-outline">HMR</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">🔌</span>
+                        HTMX Integration
+                    </div>
+                    <p>Enhance server-rendered templates with snappy, declarative interactions.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-accent badge-outline">HTML first</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">🏔️</span>
+                        Alpine.js
+                    </div>
+                    <p>Lightweight reactivity layer that feels familiar for Vue enthusiasts.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-ghost">Reactive</div>
+                        <div class="badge badge-ghost">Lightweight</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">🐍</span>
+                        Django Backend
+                    </div>
+                    <p>Robust Python framework with batteries included for auth, ORM, and admin.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-neutral badge-outline">Admin</div>
+                        <div class="badge badge-neutral badge-outline">ORM</div>
+                    </div>
+                </div>
+            </div>
+            <div class="card card-bordered bg-base-100 shadow-lg">
+                <div class="card-body">
+                    <div class="card-title">
+                        <span class="text-3xl">🚀</span>
+                        UV Tooling
+                    </div>
+                    <p>Blazing fast Python package manager backed by Rust performance.</p>
+                    <div class="card-actions">
+                        <div class="badge badge-info badge-outline">Rust</div>
+                        <div class="badge badge-info badge-outline">Speed</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Demo -->
+    <section class="grid gap-8 lg:grid-cols-2">
+        <div class="card card-bordered bg-base-100 shadow-xl">
+            <div class="card-body">
+                <div class="card-title">
+                    <span class="text-2xl font-semibold">Alpine.js Counter</span>
+                    <span class="badge badge-outline">Reactive Demo</span>
+                </div>
+                <p class="opacity-70">Click the controls to watch Alpine.js update state instantly.</p>
+                <div class="card-actions justify-center">
+                    <div class="join" x-data="{ count: 0 }">
+                        <button class="btn join-item btn-outline" @click="count = Math.max(0, count - 1)" :disabled="count <= 0">-</button>
+                        <span class="btn join-item btn-ghost pointer-events-none text-xl font-bold min-w-[4rem]" x-text="count">0</span>
+                        <button class="btn join-item btn-primary" @click="count++">+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card card-bordered bg-base-100 shadow-xl">
+            <div class="card-body">
+                <div class="card-title">
+                    <span class="text-2xl font-semibold">HTMX Dynamic Content</span>
+                    <span class="badge badge-outline badge-primary">Progressive Enhancement</span>
+                </div>
+                <p class="opacity-70">Load a server-side message without leaving the page.</p>
+                <div class="card-actions flex-col items-stretch gap-4 sm:flex-row">
+                    <button 
+                        class="btn btn-primary flex-1"
+                        hx-get="/api/hello/"
+                        hx-target="#htmx-result"
+                        hx-swap="innerHTML">
+                        Load Message
+                    </button>
+                    <button 
+                        class="btn btn-outline flex-1"
+                        hx-get="/api/hello/?variant=alt"
+                        hx-target="#htmx-result"
+                        hx-swap="innerHTML">
+                        Load Alternate
+                    </button>
+                </div>
+                <div id="htmx-result" class="alert alert-info mt-4 flex min-h-[3rem] items-center justify-center">
+                    <span>Click a button to fetch a message with HTMX.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Responsive Showcase -->
+    <section class="card card-bordered bg-base-100 shadow-xl">
+        <div class="card-body">
+            <div class="card-title">
+                <span class="text-2xl font-semibold">Responsive Layouts</span>
+                <span class="badge badge-outline badge-success">Try resizing</span>
+            </div>
+            <p class="opacity-70">Tailwind and daisyUI make responsive design effortless.</p>
+            <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                <div class="card bg-gradient-to-br from-blue-500 to-blue-400 text-white shadow-lg">
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-white">Mobile First</h3>
+                        <p class="opacity-90">Stacked layouts with smart spacing.</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-emerald-500 to-emerald-400 text-white shadow-lg">
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-white">Tablet Ready</h3>
+                        <p class="opacity-90">Responsive grids with minimal code.</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-purple-500 to-purple-400 text-white shadow-lg">
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-white">Desktop</h3>
+                        <p class="opacity-90">Multi-column layouts with ease.</p>
+                    </div>
+                </div>
+                <div class="card bg-gradient-to-br from-amber-500 to-amber-400 text-white shadow-lg">
+                    <div class="card-body items-center text-center">
+                        <h3 class="card-title text-white">Large Screens</h3>
+                        <p class="opacity-90">Scale up typography and spacing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

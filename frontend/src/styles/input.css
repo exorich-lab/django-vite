@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@config "../../tailwind.config.js";
+@plugin "daisyui";
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Custom utility styles */
+@layer utilities {
+  .text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+}
